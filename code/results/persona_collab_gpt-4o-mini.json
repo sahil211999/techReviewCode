@@ -1,0 +1,370 @@
+{
+  "metrics": {
+    "n": 50,
+    "n_parsed": 50,
+    "parse_errors": 0,
+    "accuracy": 0.44,
+    "MAE": 0.88,
+    "RMSE": 1.3564659966250536,
+    "avg_prompt_chars": 3714.48,
+    "config": {
+      "model": "gpt-4o-mini",
+      "item_topk": 5,
+      "neighbor_topk": 3,
+      "item_topk_collab": 2,
+      "method": "persona_db_collab"
+    }
+  },
+  "rows": [
+    {
+      "user_id": "AH4FTFXKG5J2OOZDKX7UAILJADKA",
+      "target_item": "B07W5LCL3M",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 3182
+    },
+    {
+      "user_id": "AH44XNXE377GVKS2XPVGKRSLTOQA",
+      "target_item": "B08BL38D86",
+      "gold": 1,
+      "pred": 4,
+      "prompt_chars": 3240
+    },
+    {
+      "user_id": "AHGBIU2RDSQUGFPZPZICTPGDEOOQ",
+      "target_item": "B09CNKH44R",
+      "gold": 2,
+      "pred": 4,
+      "prompt_chars": 3978
+    },
+    {
+      "user_id": "AFNTSVIYFEGL4LCVQ57LQLNT6FEA",
+      "target_item": "B071LKMMQ3",
+      "gold": 3,
+      "pred": 4,
+      "prompt_chars": 3744
+    },
+    {
+      "user_id": "AFUQ5FU5VBKT45SDEIF5255S26WA",
+      "target_item": "B082L3XQGR",
+      "gold": 3,
+      "pred": 4,
+      "prompt_chars": 3583
+    },
+    {
+      "user_id": "AHZCZUD6GBJYNJVHADRVQJ5P4PZA",
+      "target_item": "B00CRL9QZA",
+      "gold": 5,
+      "pred": 4,
+      "prompt_chars": 3638
+    },
+    {
+      "user_id": "AFJTZ5FZSDXZRWIGQP3R5QQ3HYCQ",
+      "target_item": "B0002M6B2M",
+      "gold": 3,
+      "pred": 4,
+      "prompt_chars": 3943
+    },
+    {
+      "user_id": "AF7LYSQRGKYWYZUXATF7RHDNMUKQ",
+      "target_item": "B00F1I35NU",
+      "gold": 4,
+      "pred": 5,
+      "prompt_chars": 3725
+    },
+    {
+      "user_id": "AGGZKHCCS265XFSRHVC2QKC6WSNQ",
+      "target_item": "B001032GK8",
+      "gold": 4,
+      "pred": 4,
+      "prompt_chars": 3947
+    },
+    {
+      "user_id": "AHYCLVA25UCDXZWWVHAD3JWBA52Q",
+      "target_item": "B004SL01KQ",
+      "gold": 3,
+      "pred": 3,
+      "prompt_chars": 3635
+    },
+    {
+      "user_id": "AGFUJJJTJMQXQT2PGDBAJE6DIPQA",
+      "target_item": "B085ZS2G6N",
+      "gold": 5,
+      "pred": 4,
+      "prompt_chars": 3570
+    },
+    {
+      "user_id": "AFWFB5V4E3HP54HEMSNSV7UIVKOA",
+      "target_item": "B000BBORH0",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 3787
+    },
+    {
+      "user_id": "AFYJYFLJZURI4XAQYFEW7TNROINQ",
+      "target_item": "B019NY2PKG",
+      "gold": 3,
+      "pred": 5,
+      "prompt_chars": 4067
+    },
+    {
+      "user_id": "AERFSPK247BYFJRIWTN3MCQ5Q2IA",
+      "target_item": "B00724YG0M",
+      "gold": 5,
+      "pred": 4,
+      "prompt_chars": 3692
+    },
+    {
+      "user_id": "AHFTK5JQZDL3U3Y3F6XX3XELYJXA",
+      "target_item": "B0009FZWMW",
+      "gold": 2,
+      "pred": 4,
+      "prompt_chars": 3194
+    },
+    {
+      "user_id": "AEJLDE2NMFTUMKBOMFJSS7O5SKVA",
+      "target_item": "B000EENH84",
+      "gold": 5,
+      "pred": 1,
+      "prompt_chars": 4226
+    },
+    {
+      "user_id": "AF5WIG3GZRQ7L6NLPY2WBXD4TGSQ",
+      "target_item": "B07XQTRWMX",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 3801
+    },
+    {
+      "user_id": "AESSTMEMLNY6EZYHFBGRB3EXPH5A",
+      "target_item": "B07M6RVR1Y",
+      "gold": 1,
+      "pred": 4,
+      "prompt_chars": 4043
+    },
+    {
+      "user_id": "AE6EQIABG3FI5DVKJ6ZQHNNGFMVA",
+      "target_item": "B01H7N19W0",
+      "gold": 5,
+      "pred": 3,
+      "prompt_chars": 3756
+    },
+    {
+      "user_id": "AFWDIDKEEY6Z2RHSQOAB3VZBBJPA",
+      "target_item": "B07Q3RRC3L",
+      "gold": 4,
+      "pred": 3,
+      "prompt_chars": 3711
+    },
+    {
+      "user_id": "AEXSMHDVCZYUBHFPNCM3XNREZRLA",
+      "target_item": "B0002DV6J4",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 3630
+    },
+    {
+      "user_id": "AF6KFUOINTUGYOQBLOGHCQ7N5T7A",
+      "target_item": "B004MNCVYY",
+      "gold": 5,
+      "pred": 4,
+      "prompt_chars": 3711
+    },
+    {
+      "user_id": "AFHKYA6XR46F5VANTDSDUYRPWHWA",
+      "target_item": "B000LPNRQ8",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 3371
+    },
+    {
+      "user_id": "AFVVXXIKZZBRKJNLZCZM6JI7JO3Q",
+      "target_item": "B000BHCUNM",
+      "gold": 5,
+      "pred": 4,
+      "prompt_chars": 3535
+    },
+    {
+      "user_id": "AGTBW4IPFTN5RZKKU2ECLENRJ5EQ",
+      "target_item": "B00XJE3W7C",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 4114
+    },
+    {
+      "user_id": "AHVXFTCZGZ6EI6NDOTBO5HH6TO6Q",
+      "target_item": "B00074B67A",
+      "gold": 1,
+      "pred": 3,
+      "prompt_chars": 3765
+    },
+    {
+      "user_id": "AGSLGFSIICJ6MZXUCZJQXTJGGWHA",
+      "target_item": "B0192JLIUU",
+      "gold": 5,
+      "pred": 4,
+      "prompt_chars": 3698
+    },
+    {
+      "user_id": "AFIKWOAP6QGNFWNG2CTS4VWQ6DVQ",
+      "target_item": "B076PBDQSB",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 3695
+    },
+    {
+      "user_id": "AHRVGHVRCR26LHIH2DMCYDG2DR5Q",
+      "target_item": "B08YCY5SWV",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 3245
+    },
+    {
+      "user_id": "AEER2N4OMRBWAG7BWDUO2DOVBICA",
+      "target_item": "B09Q3CM39Q",
+      "gold": 3,
+      "pred": 4,
+      "prompt_chars": 3494
+    },
+    {
+      "user_id": "AGWVA2PPESBPQ5XK32DPGGH7KHRQ",
+      "target_item": "B000E3F0B2",
+      "gold": 4,
+      "pred": 4,
+      "prompt_chars": 3761
+    },
+    {
+      "user_id": "AF7GD2Q2EFV5BS6JMJ55SXFSH7VQ",
+      "target_item": "B083ZWDTXW",
+      "gold": 4,
+      "pred": 4,
+      "prompt_chars": 3894
+    },
+    {
+      "user_id": "AF25OVZVX6TCZSHSREIF6S5U2ESQ",
+      "target_item": "B0002D0CGC",
+      "gold": 5,
+      "pred": 4,
+      "prompt_chars": 3745
+    },
+    {
+      "user_id": "AFSLINKZ3C3YPENWB4RRFFWFTFWQ",
+      "target_item": "B08G4S1NH5",
+      "gold": 3,
+      "pred": 4,
+      "prompt_chars": 4051
+    },
+    {
+      "user_id": "AHOXVDM6P6KSDCXQ25BC5EFPSGPQ",
+      "target_item": "B072XKP8TH",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 4231
+    },
+    {
+      "user_id": "AGFN3252BBTYUJUUDQMAGYZNUT5A_2_1",
+      "target_item": "B0963DQ2JQ",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 3967
+    },
+    {
+      "user_id": "AF6NBAVCGH5V25SZ3O4ZLYXEYMUQ",
+      "target_item": "B0947TFWNY",
+      "gold": 5,
+      "pred": 4,
+      "prompt_chars": 3162
+    },
+    {
+      "user_id": "AGPS4MKW2SPRUBQTEXHH2EM6V36Q",
+      "target_item": "B07J5SX6X1",
+      "gold": 1,
+      "pred": 5,
+      "prompt_chars": 3571
+    },
+    {
+      "user_id": "AEMDDZ3HHWG5EMSWJVYG5AAIECSA",
+      "target_item": "B0845N5SZZ",
+      "gold": 5,
+      "pred": 4,
+      "prompt_chars": 3951
+    },
+    {
+      "user_id": "AHO4DJZABJPL3HV3N6LQ74I5RU6Q",
+      "target_item": "B0B8S6QMTR",
+      "gold": 4,
+      "pred": 5,
+      "prompt_chars": 3795
+    },
+    {
+      "user_id": "AGRGXNN3Q2FEQKSAMAEJ5TSWX7HQ",
+      "target_item": "B00SCP7IB4",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 3607
+    },
+    {
+      "user_id": "AEJO75YNQXAOIKXC2PF4CZEORMUQ",
+      "target_item": "B00BBVWLXG",
+      "gold": 5,
+      "pred": 3,
+      "prompt_chars": 3780
+    },
+    {
+      "user_id": "AH6QRDO6HKNPVRJKKPPZVPI5DCIA",
+      "target_item": "B0BNBTD4MD",
+      "gold": 4,
+      "pred": 4,
+      "prompt_chars": 3812
+    },
+    {
+      "user_id": "AGHSPVASDIEPLDYW7CFT63AWFSLQ",
+      "target_item": "B092CJZN5Z",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 3650
+    },
+    {
+      "user_id": "AFJXNCDE3OP52NRFBQ6KL2B6F5KA",
+      "target_item": "B074ZBCFV3",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 2952
+    },
+    {
+      "user_id": "AGXGOWEGH57GQAL7MFXUJYTDYVIA",
+      "target_item": "B09YGYVCK9",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 3903
+    },
+    {
+      "user_id": "AFBRDKEF4W5LHCUKYOX4TSB6WDDA",
+      "target_item": "B001LRMQH6",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 3790
+    },
+    {
+      "user_id": "AFRZCFDIACP4DIDZH3CNP3PIGBKA",
+      "target_item": "B07S79FL3H",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 3666
+    },
+    {
+      "user_id": "AG4I2SCE6FXTCGURJIKBKXEXCHIA",
+      "target_item": "B01BGWIFSO",
+      "gold": 5,
+      "pred": 4,
+      "prompt_chars": 4053
+    },
+    {
+      "user_id": "AGTW6EIKVNWE4ZGPPO4BOIBIEYMQ",
+      "target_item": "B085QHX6DX",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 3663
+    }
+  ]
+}

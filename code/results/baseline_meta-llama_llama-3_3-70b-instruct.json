@@ -1,0 +1,318 @@
+{
+  "metrics": {
+    "n": 50,
+    "n_parsed": 49,
+    "parse_errors": 1,
+    "accuracy": 0.4897959183673469,
+    "MAE": 0.9795918367346939,
+    "RMSE": 1.538618516324144,
+    "avg_prompt_chars": 901.5,
+    "config": {
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "item_topk": 5,
+      "method": "baseline"
+    }
+  },
+  "rows": [
+    {
+      "user_id": "AH4FTFXKG5J2OOZDKX7UAILJADKA",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 622
+    },
+    {
+      "user_id": "AH44XNXE377GVKS2XPVGKRSLTOQA",
+      "gold": 1,
+      "pred": 5,
+      "prompt_chars": 510
+    },
+    {
+      "user_id": "AHGBIU2RDSQUGFPZPZICTPGDEOOQ",
+      "gold": 2,
+      "pred": 4,
+      "prompt_chars": 1297
+    },
+    {
+      "user_id": "AFNTSVIYFEGL4LCVQ57LQLNT6FEA",
+      "gold": 3,
+      "pred": 5,
+      "prompt_chars": 803
+    },
+    {
+      "user_id": "AFUQ5FU5VBKT45SDEIF5255S26WA",
+      "gold": 3,
+      "pred": 5,
+      "prompt_chars": 757
+    },
+    {
+      "user_id": "AHZCZUD6GBJYNJVHADRVQJ5P4PZA",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 774
+    },
+    {
+      "user_id": "AFJTZ5FZSDXZRWIGQP3R5QQ3HYCQ",
+      "gold": 3,
+      "pred": 5,
+      "prompt_chars": 957
+    },
+    {
+      "user_id": "AF7LYSQRGKYWYZUXATF7RHDNMUKQ",
+      "gold": 4,
+      "pred": 4,
+      "prompt_chars": 671
+    },
+    {
+      "user_id": "AGGZKHCCS265XFSRHVC2QKC6WSNQ",
+      "gold": 4,
+      "pred": 4,
+      "prompt_chars": 1297
+    },
+    {
+      "user_id": "AHYCLVA25UCDXZWWVHAD3JWBA52Q",
+      "gold": 3,
+      "pred": 4,
+      "prompt_chars": 843
+    },
+    {
+      "user_id": "AGFUJJJTJMQXQT2PGDBAJE6DIPQA",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 975
+    },
+    {
+      "user_id": "AFWFB5V4E3HP54HEMSNSV7UIVKOA",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 1005
+    },
+    {
+      "user_id": "AFYJYFLJZURI4XAQYFEW7TNROINQ",
+      "gold": 3,
+      "pred": 5,
+      "prompt_chars": 1225
+    },
+    {
+      "user_id": "AERFSPK247BYFJRIWTN3MCQ5Q2IA",
+      "gold": 5,
+      "pred": 4,
+      "prompt_chars": 995
+    },
+    {
+      "user_id": "AHFTK5JQZDL3U3Y3F6XX3XELYJXA",
+      "gold": 2,
+      "pred": 5,
+      "prompt_chars": 400
+    },
+    {
+      "user_id": "AEJLDE2NMFTUMKBOMFJSS7O5SKVA",
+      "gold": 5,
+      "pred": 2,
+      "prompt_chars": 1223
+    },
+    {
+      "user_id": "AF5WIG3GZRQ7L6NLPY2WBXD4TGSQ",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 1080
+    },
+    {
+      "user_id": "AESSTMEMLNY6EZYHFBGRB3EXPH5A",
+      "gold": 1,
+      "pred": 5,
+      "prompt_chars": 1297
+    },
+    {
+      "user_id": "AE6EQIABG3FI5DVKJ6ZQHNNGFMVA",
+      "gold": 5,
+      "pred": 3,
+      "prompt_chars": 554
+    },
+    {
+      "user_id": "AFWDIDKEEY6Z2RHSQOAB3VZBBJPA",
+      "gold": 4,
+      "pred": 5,
+      "prompt_chars": 565
+    },
+    {
+      "user_id": "AEXSMHDVCZYUBHFPNCM3XNREZRLA",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 439
+    },
+    {
+      "user_id": "AF6KFUOINTUGYOQBLOGHCQ7N5T7A",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 653
+    },
+    {
+      "user_id": "AFHKYA6XR46F5VANTDSDUYRPWHWA",
+      "gold": 5,
+      "pred": null,
+      "prompt_chars": 720
+    },
+    {
+      "user_id": "AFVVXXIKZZBRKJNLZCZM6JI7JO3Q",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 674
+    },
+    {
+      "user_id": "AGTBW4IPFTN5RZKKU2ECLENRJ5EQ",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 1297
+    },
+    {
+      "user_id": "AHVXFTCZGZ6EI6NDOTBO5HH6TO6Q",
+      "gold": 1,
+      "pred": 3,
+      "prompt_chars": 1297
+    },
+    {
+      "user_id": "AGSLGFSIICJ6MZXUCZJQXTJGGWHA",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 1286
+    },
+    {
+      "user_id": "AFIKWOAP6QGNFWNG2CTS4VWQ6DVQ",
+      "gold": 5,
+      "pred": 3,
+      "prompt_chars": 1048
+    },
+    {
+      "user_id": "AHRVGHVRCR26LHIH2DMCYDG2DR5Q",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 482
+    },
+    {
+      "user_id": "AEER2N4OMRBWAG7BWDUO2DOVBICA",
+      "gold": 3,
+      "pred": 4,
+      "prompt_chars": 840
+    },
+    {
+      "user_id": "AGWVA2PPESBPQ5XK32DPGGH7KHRQ",
+      "gold": 4,
+      "pred": 4,
+      "prompt_chars": 1044
+    },
+    {
+      "user_id": "AF7GD2Q2EFV5BS6JMJ55SXFSH7VQ",
+      "gold": 4,
+      "pred": 5,
+      "prompt_chars": 636
+    },
+    {
+      "user_id": "AF25OVZVX6TCZSHSREIF6S5U2ESQ",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 346
+    },
+    {
+      "user_id": "AFSLINKZ3C3YPENWB4RRFFWFTFWQ",
+      "gold": 3,
+      "pred": 5,
+      "prompt_chars": 1154
+    },
+    {
+      "user_id": "AHOXVDM6P6KSDCXQ25BC5EFPSGPQ",
+      "gold": 5,
+      "pred": 4,
+      "prompt_chars": 1202
+    },
+    {
+      "user_id": "AGFN3252BBTYUJUUDQMAGYZNUT5A_2_1",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 1297
+    },
+    {
+      "user_id": "AF6NBAVCGH5V25SZ3O4ZLYXEYMUQ",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 428
+    },
+    {
+      "user_id": "AGPS4MKW2SPRUBQTEXHH2EM6V36Q",
+      "gold": 1,
+      "pred": 5,
+      "prompt_chars": 475
+    },
+    {
+      "user_id": "AEMDDZ3HHWG5EMSWJVYG5AAIECSA",
+      "gold": 5,
+      "pred": 4,
+      "prompt_chars": 1156
+    },
+    {
+      "user_id": "AHO4DJZABJPL3HV3N6LQ74I5RU6Q",
+      "gold": 4,
+      "pred": 5,
+      "prompt_chars": 1297
+    },
+    {
+      "user_id": "AGRGXNN3Q2FEQKSAMAEJ5TSWX7HQ",
+      "gold": 5,
+      "pred": 4,
+      "prompt_chars": 338
+    },
+    {
+      "user_id": "AEJO75YNQXAOIKXC2PF4CZEORMUQ",
+      "gold": 5,
+      "pred": 3,
+      "prompt_chars": 1155
+    },
+    {
+      "user_id": "AH6QRDO6HKNPVRJKKPPZVPI5DCIA",
+      "gold": 4,
+      "pred": 4,
+      "prompt_chars": 1297
+    },
+    {
+      "user_id": "AGHSPVASDIEPLDYW7CFT63AWFSLQ",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 600
+    },
+    {
+      "user_id": "AFJXNCDE3OP52NRFBQ6KL2B6F5KA",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 579
+    },
+    {
+      "user_id": "AGXGOWEGH57GQAL7MFXUJYTDYVIA",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 1117
+    },
+    {
+      "user_id": "AFBRDKEF4W5LHCUKYOX4TSB6WDDA",
+      "gold": 5,
+      "pred": 4,
+      "prompt_chars": 1162
+    },
+    {
+      "user_id": "AFRZCFDIACP4DIDZH3CNP3PIGBKA",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 634
+    },
+    {
+      "user_id": "AG4I2SCE6FXTCGURJIKBKXEXCHIA",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 1297
+    },
+    {
+      "user_id": "AGTW6EIKVNWE4ZGPPO4BOIBIEYMQ",
+      "gold": 5,
+      "pred": 5,
+      "prompt_chars": 1275
+    }
+  ]
+}

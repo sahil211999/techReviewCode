@@ -1,0 +1,6 @@
+# Core
+openai>=1.50.0
+numpy>=1.24
+# Claude (Amazon multi-model runs when ANTHROPIC_API_KEY is set)
+anthropic>=0.40.0
+# Llama: OpenAI-compatible client only (Together or OpenRouter via adapters/llm_api.py)
